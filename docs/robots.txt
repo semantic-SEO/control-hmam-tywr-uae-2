@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/control-hmam-tywr-uae-2/sitemap.xml
